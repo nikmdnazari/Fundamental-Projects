@@ -1,36 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Home</title>
+    <title>Bus Arrival</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="https://kit.fontawesome.com/6a4d08f9c5.js" crossorigin="anonymous"></script>
     <script src="script.js"></script>
   </head>
   <body>
-    <h1>Bus Arrival App</h1>
-    <h3>Bus Stop ID</h3>
-    <input id="busStopId" type="text" placeholder="Enter a bus stop ID" />
-    <button onclick="showArrival()">Show Arrival</button>
-
-    <div class="container">
-      <table id="bus-service-table">
-        <thead>
-          <tr> 
-            <th>Bus No.</th>
-            <th>Bus Operator</th>
-            <th>Next Arrival</th>
-          </tr>
-        </thead>
-        <tbody>
-          
-        </tbody>
-        
-        <tr>
-  
-        </tr>
-      </table>
+    <div id="header">
+      <div class="container">
+      <h1>Bus Arrival App</h1>
+      <h3>Bus Stop ID</h3>
+      <input id="busStopId" type="text" placeholder="Enter a bus stop ID" />
+      <button onclick="showArrival()">Show Arrival</button>
+    </div>
+      </div>
     </div>
     
+    <div id="bus-info-table" style="display:none;">
+      <div class="container">
+        <table>
+          <thead>
+            <tr> 
+              <th>Bus No.</th>
+              <th>Bus Operator</th>
+              <th>Next Arrival</th>
+            </tr>
+          </thead>
+          <tbody id="bus-service-row">
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer>
+      <img src="bus.jpg"
+    </footer>
   </body>
 </html>
